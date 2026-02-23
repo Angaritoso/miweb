@@ -1,1 +1,2 @@
 primer script para prueba de git
+cambio para ignorar sript
